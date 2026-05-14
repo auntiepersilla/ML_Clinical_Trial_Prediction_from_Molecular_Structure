@@ -1,0 +1,4 @@
+Phase,Test_Accuracy,Test_ROC_AUC,Class0_Accuracy,Class1_Accuracy
+1,0.5687,0.5821,0.3883,0.7044
+2,0.5824,0.6067,0.5663,0.5987
+3,0.6736,0.6527,0.3307,0.8437
